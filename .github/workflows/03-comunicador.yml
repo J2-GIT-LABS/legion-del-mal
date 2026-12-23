@@ -35,6 +35,7 @@ on:
         required: true
         type: choice
         options:
+          - ⚪️ Baja
           - 🟢 Normal
           - 🟡 Alta
           - 🔴 Crítica
