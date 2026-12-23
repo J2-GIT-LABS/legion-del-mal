@@ -28,6 +28,7 @@ on:
           - dragon
           - fox
           - king
+          - C3PO
 
       prioridad:
         description: 'Nivel de prioridad'
@@ -48,6 +49,7 @@ jobs:
 
       - name: Imprimir inputs
         run: |
+          echo "Prioridad: ${{inputs.prioridad}}"
           echo "================================"
           echo "    Transmisión interceptada"
           echo "================================"
