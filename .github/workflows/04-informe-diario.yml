@@ -10,7 +10,7 @@ on:
   #        │ │ │ │ │
   # - cron: '0 8 * * *' # Cada día a las 8:00 UTC
   workflow_dispatch:
-
+#Permiso para escribir en el repositorio
 permissions:
   contents: write
 
@@ -19,6 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Brainiac accede a la base
+        #Habilita al workflow a tener acceso al repositorio
         uses: actions/checkout@v4
 
       - name: Generar informe de dominación
@@ -39,7 +40,7 @@ jobs:
           # Esto genera un número aleatorio entre 16 y 20 (inclusive)
           # RANDOM % 5 genera un número entre 0 y 4, luego se suma 16 -> rango 16-20
           DRONES=$((RANDOM % 5 + 16))
-
+          # RANDOM % 6 genera un número entre 0 y 5, luego se suma 95 -> rango 95-100
           VIGILANCIA=$((RANDOM % 6 + 95))
 
           # Escribir el informe al final del README

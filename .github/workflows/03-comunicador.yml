@@ -1,11 +1,14 @@
 name: Comunicador de la Legión
 
 on:
+  #Ejecuta el workflow de forma manual
   workflow_dispatch:
+    #Datos ingresados por el usuario que ejecuta el job
     inputs:
       villano:
         description: '¿Qué villano envía el mensaje?'
         required: true
+        #Input de seleccion Multiple
         type: choice
         options:
           - Lex Luthor
@@ -41,11 +44,13 @@ on:
           - 🔴 Crítica
 
 jobs:
+  #Nombre de la tarea
   transmitir-mensaje:
     runs-on: ubuntu-latest
-
+    #accion o pasos
     steps:
       - name: Instalar el tranmisor de la Legión
+        #Instalar una dependencia en el contenedor
         run: sudo apt-get install -y cowsay
 
       - name: Imprimir inputs

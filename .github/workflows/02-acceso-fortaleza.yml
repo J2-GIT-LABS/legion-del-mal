@@ -1,6 +1,7 @@
 name: 🌋 Acceso a la Fortaleza Prohibida
 
 on:
+  #Ejecuta el workflow de forma manual
   workflow_dispatch:
 
 jobs:
@@ -18,6 +19,8 @@ jobs:
           echo "❌ pero qué pasó? no hay nada"
 
       - name: 'Brainiac desbloquea la bóveda'
+        #Habilita al workflow a tener acceso al repositorio
+        #Permite ejecutar comando ls en linux
         uses: actions/checkout@v4
 
       - name: 'Ahora sí, vamos a ver los planes'
