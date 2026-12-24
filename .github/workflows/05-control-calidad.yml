@@ -12,9 +12,13 @@ jobs:
 
     steps:
       - name: Brainiac accede a los planes
+        #Accedemos al repositorio
         uses: actions/checkout@v4
 
       - name: El consejo revisa los cambios
+        #Ejecuta el script que esta en la carpeta /scripts dentro del repositorio
         run: |
+          #Otorgamos permiso de ejecucion al archivo
           chmod +x scripts/validar-planes.sh
+          #Ejecutamos el script
           ./scripts/validar-planes.sh
